@@ -1,0 +1,6 @@
+{
+  "name": "Go GC Stats Visualizer",
+  "description": "A customizable dashboard for Go runtime memory and GC metrics, featuring interactive diagram configuration, live simulated sandboxes, and a real-time integration proxy for physical Go apps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
